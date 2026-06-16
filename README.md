@@ -1,6 +1,6 @@
-# FIFA 2026 World Cup — Google Calendar (Taiwan Time)
+# FIFA 2026 World Cup — Google Calendar
 
-Add 2026 FIFA World Cup matches to your Google Calendar with all times in **Taiwan Time (UTC+8)**. Covers group stage matches for 6 teams popular in Taiwan (South Korea, Japan, France, Argentina, Portugal, England), plus knockout stage placeholders through the Final.
+A Google Calendar focused on teams with high search interest in Taiwan during the 2026 FIFA World Cup: South Korea, Japan, France, Argentina, Portugal, and England. Also includes knockout stage placeholder events from the Round of 32 through the Final.
 
 ---
 
@@ -66,27 +66,24 @@ Use this if you want to import the matches into a calendar you own and manage yo
 
 **Group stage — 18 matches across 6 teams:**
 
-| Team | Group | Why included |
+| Team | Group | Google Trends interest in Taiwan |
 |---|---|---|
-| South Korea | A | Son Heung-min, Asian connection |
-| Japan | F | Nearby, strong dark horse |
-| France | I | Mbappé, title favorite |
-| Argentina | J | Messi, highest buzz in Taiwan |
+| South Korea | A | Son Heung-min, strong Asian following |
+| Japan | F | Nearby, consistently high interest |
+| France | I | Mbappé, title contender |
+| Argentina | J | Messi, highest search volume in Taiwan |
 | Portugal | K | Ronaldo |
 | England | L | Premier League fan base |
 
 **Knockout stage — 26 placeholder events:** Round of 32 (16), Round of 16 (8), Quarterfinals (4), Semifinals (2), Third-place match (1), Final (1)
 
-All times are in **Taiwan Time (UTC+8)**. Time sources: Sky Sports official schedule (BST converted to UTC+8); opening match from ESPN.
-
 ---
 
 ## Limitations
 
-- Does not cover all 48 group stage matches — only teams with strong followings in Taiwan.
+- Does not cover all 48 group stage matches — only the 6 teams listed above.
 - Knockout stage titles are placeholders (e.g., "⚽ 32強 第1場") until group stage ends.
 - The script does not auto-update. Run `resetFIFAMatches()` manually if you need to reflect schedule changes.
-- Match times are based on official schedules published before the tournament. Reschedules are not reflected automatically.
 
 ---
 
