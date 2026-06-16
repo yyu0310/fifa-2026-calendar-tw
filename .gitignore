@@ -1,0 +1,6 @@
+.clasp.json
+.clasp-account
+.env*
+*.log
+node_modules/
+工作日誌.md
