@@ -1,0 +1,40 @@
+# fifa-2026-calendar-tw
+
+> Google Apps Script that adds 2026 FIFA World Cup matches to Google Calendar, focused on teams with high search interest in Taiwan.
+
+## What this repo does
+
+Populates a Google Calendar with:
+- 18 group stage matches across 6 teams (South Korea, Japan, France, Argentina, Portugal, England)
+- 26 knockout stage placeholder events (Round of 32 through Final)
+- Opening match (Mexico vs. South Africa)
+
+## Key facts
+
+- Single .gs file — paste into Google Apps Script, set CALENDAR_ID, run functions manually
+- No API keys required — runs under the user's own Google account
+- Public calendar available for direct subscription (no setup needed)
+- Knockout stage events use placeholder titles until group stage results are confirmed
+
+## Files
+
+- `add_fifa_matches_to_calendar.gs` — Main script
+- `README.md` — English setup guide
+- `README.zh-TW.md` — Traditional Chinese guide
+- `README.zh-CN.md` — Simplified Chinese guide
+- `AGENTS.md` — AI assistant context; CLAUDE.md and GEMINI.md are symlinks here
+- `LICENSE` — MIT
+
+## Setup in 3 steps
+
+```
+1. Open Google Apps Script → new project → paste .gs file
+2. Replace YOUR_CALENDAR_ID_HERE with your Google Calendar ID
+3. Run: addFIFAMatches() → addKnockoutPlaceholders() → addOpeningMatch()
+```
+
+## Limitations
+
+- Covers only 6 teams, not all 48 group stage matches
+- Knockout titles are placeholders until group stage ends
+- No auto-update — manual re-run required for schedule changes
